@@ -6,7 +6,7 @@ Your site has been completely rebuilt using **React** and **Tailwind CSS** based
 
 ## 🚀 Development Server
 
-The site is now running at: **http://localhost:5173/**
+The site is now running at: ****
 
 Simply open this URL in your browser to see the new site!
 
@@ -130,7 +130,7 @@ Each component file contains the content for its section. Simply edit the text, 
 
 **Built with ❤️ using React & Tailwind CSS**
 
-Open http://localhost:5173/ in your browser to see the site! 🎉
+Open ======== in your browser to see the site! 🎉
 ```
 
 ## 🎨 Design Highlights
